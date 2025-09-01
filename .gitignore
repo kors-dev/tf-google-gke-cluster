@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+# Local vars (ніколи не коміть)
+*.tfvars
+*.tfvars.json
+# Terraform CLI config
+.terraformrc
+terraform.rc
+# Plans
+*.plan
+# Infracost артефакти
+infracost*.json
